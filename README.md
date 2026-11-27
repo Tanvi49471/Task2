@@ -247,6 +247,8 @@ In the AWS Console, verify:
 
 ## Screenshots
 
+![Application Security Group](./diagram.png)
+
 Application-tier resources:  
 ![Application Tier](./Appl.png)
 
